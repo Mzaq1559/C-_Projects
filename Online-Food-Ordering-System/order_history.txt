@@ -1,0 +1,9 @@
+Customer: 23sami
+Phone: 23
+Address: 232
+Order Time: Sat May 10 15:48:17 2025
+Items:
+Subtotal: Rs.0
+Total: Rs.0
+Estimated Delivery: 25-35 minutes
+----------------------------------------
